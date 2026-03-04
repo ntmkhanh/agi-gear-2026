@@ -1,0 +1,17 @@
+/* Custom styles for Editor */
+.editor-visual-editor__post-title-wrapper {
+    border-bottom: 1px solid #eee;
+    margin-top: 0 !important;
+    position: sticky;
+    top: 0;
+    right: 280px;
+    z-index: 20;
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+}
+
+.editor-visual-editor__post-title-wrapper h1 {
+    padding: 12px 16px;
+    margin: 0 !important;
+    font-size: 36px;
+}

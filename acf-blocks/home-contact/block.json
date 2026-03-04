@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "refine-lab/agi-contact",
+  "title": "Contact Us",
+  "description": "Contact Us section",
+  "category": "theme",
+  "icon": "email",
+  "keywords": ["section", "contact", "form"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "index.php"
+  },
+  "supports": {
+    "typography": { "fontSize": true, "lineHeight": true },
+    "color": { "text": true, "background": true },
+    "spacing": { "margin": true, "padding": true }
+  }
+}

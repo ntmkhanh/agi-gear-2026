@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "refine-lab/agi-compat",
+  "title": "Compatibility Search",
+  "description": "Compatibility search section",
+  "category": "theme",
+  "icon": "search",
+  "keywords": ["section", "compatibility", "search"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "index.php"
+  },
+  "supports": {
+    "typography": { "fontSize": true, "lineHeight": true },
+    "color": { "text": true, "background": true },
+    "spacing": { "margin": true, "padding": true }
+  }
+}

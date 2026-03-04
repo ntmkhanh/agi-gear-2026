@@ -1,0 +1,37 @@
+.swiper-pagination-bullet {
+    @apply w-8 h-4! rounded-full! bg-neutral-800/40 mx-0! transition-all duration-300 ease-in-out;
+
+    &.swiper-pagination-bullet-active {
+        @apply w-48 h-4 rounded-full bg-neutral-800;
+    }
+}
+
+.swiper-slide picture {
+    @apply block w-full;
+}
+
+.swiper-slide picture img {
+    @apply w-full h-auto object-cover;
+}
+
+.wp-block-refine-lab-home-top .swiper-slide {
+    @apply h-[100vh];
+}
+
+.wp-block-refine-lab-home-top .swiper-slide picture {
+    @apply h-full;
+}
+
+.wp-block-refine-lab-home-top .swiper-slide picture img {
+    @apply w-full h-full object-cover;
+}
+
+.wp-block-refine-lab-home-top .swiper-slide::after {
+    content: '';
+    @apply absolute bottom-0 left-0 right-0 h-1/2 z-[1];
+    background: linear-gradient(to top, rgba(255,255,255,0.6) 0%, transparent 100%);
+}
+
+.wp-block-refine-lab-home-top .swiper-slide .slide-content {
+    @apply absolute top-1/2 -translate-y-1/2 left-0 right-0 flex z-[2];
+}

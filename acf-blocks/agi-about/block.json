@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "refine-lab/agi-about",
+  "title": "About AGI",
+  "description": "About AGI section",
+  "category": "theme",
+  "icon": "info",
+  "keywords": ["section", "about"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "index.php"
+  },
+  "supports": {
+    "typography": { "fontSize": true, "lineHeight": true },
+    "color": { "text": true, "background": true },
+    "spacing": { "margin": true, "padding": true }
+  }
+}

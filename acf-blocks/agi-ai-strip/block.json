@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "refine-lab/agi-ai-strip",
+  "title": "Ask AI for Help",
+  "description": "Ask AI for Help strip section",
+  "category": "theme",
+  "icon": "format-chat",
+  "keywords": ["section", "ai", "help"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "index.php"
+  },
+  "supports": {
+    "typography": { "fontSize": true, "lineHeight": true },
+    "color": { "text": true, "background": true },
+    "spacing": { "margin": true, "padding": true }
+  }
+}

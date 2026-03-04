@@ -1,0 +1,27 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "name": "refine-lab/home-top",
+    "title": "Home Top",
+    "description": "Home top section",
+    "category": "theme",
+    "icon": "block-default",
+    "keywords": ["section"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "index.php"
+    },
+    "supports": {
+        "typography": {
+            "fontSize": true,
+            "lineHeight": true
+        },
+        "color": {
+            "text": true,
+            "background": true
+        },
+        "spacing": {
+            "margin": false,
+            "padding": false
+        }
+    }
+}
